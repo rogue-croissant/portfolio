@@ -1,0 +1,50 @@
+.window {
+    position: absolute;
+
+    touch-action: pan-y;
+    user-select: none;
+    background: var(--card-bg);
+    border: 2px solid var(--card-border);
+    border-radius: 1rem;
+
+    z-index: 100;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.25);
+    animation: windowOpen 0.25s ease;
+    transform-origin: top left;
+
+
+}
+
+.window-topbar {
+    height: 45px;
+    font-weight: bold;
+    font-size: large;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+    background: var(--topbar-bg);
+    color: var(--topbar-text);
+    border-radius: 1rem 1rem 0 0;
+    cursor: grab;
+}
+
+.window-content {
+    padding: 0;
+    height: calc(100% - 45px);
+
+    display: flex;
+    flex-direction: column;
+}
+
+@keyframes windowOpen {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}

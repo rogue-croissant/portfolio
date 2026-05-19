@@ -1,0 +1,44 @@
+.contact-introduction {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 5px;
+
+    overflow-y: auto;
+
+    scrollbar-gutter: stable;
+    color: var(--text-color);
+}
+
+.contact-email-picture {
+    width: 180px;
+    height: auto;
+    object-fit: contain;
+}
+
+.contact-introduction::-webkit-scrollbar {
+    width: 6px;
+}
+
+.contact-introduction::-webkit-scrollbar-thumb {
+    background: var(--topbar-bg);
+    border-radius: 4px;
+}
+
+.contact-button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    color: var(--topbar-text);
+    background-color: var(--topbar-bg);
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.contact-button:hover {
+    background-color: var(--exit-button-hover-bg);
+    color: var(--exit-button-hover-text);
+    transform: scale(1.1);
+}

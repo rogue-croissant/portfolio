@@ -1,0 +1,134 @@
+.page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    /* horizontal */
+    align-items: center;
+    /* vertical */
+    position: relative;
+}
+
+.home-card-container {
+    background-color: var(--card-bg);
+    border: 2px solid var(--card-border);
+    border-radius: 1rem;
+    box-shadow: 0px 3px 5px var(--card-border);
+    border-color: var(--card-border);
+    width: 35%;
+    height: 450px;
+    overflow: auto;
+    touch-action: pan-y;
+    user-select: none;
+    z-index: 10;
+}
+
+.card-header {
+    color: var(--topbar-text);
+    text-align: left;
+    padding: 12px;
+    font-size: large;
+}
+
+.topBar {
+    font-weight: bold;
+    font-size: large;
+    height: 45px;
+    background-color: var(--topbar-bg);
+    border-radius: 1rem 1rem 0 0;
+    box-shadow: 0px 2px 1px var(--card-border);
+    justify-content: space-between;
+    padding: 0 10px;
+}
+
+.exitButton {
+    float: right;
+    text-align: center;
+    font-weight: bold;
+    color: var(--topbar-text);
+    margin: 10px;
+    padding: 5px 10px;
+    background-color: var(--exit-button-bg);
+    border: none;
+    border-radius: 0.5rem;
+    cursor: pointer;
+
+    transition: transform 0.2s ease;
+}
+
+.exitButton:hover {
+    color: var(--exit-button-hover-text);
+    background-color: var(--exit-button-hover-bg);
+    transform: scale(1.1);
+}
+
+.home-introduction {
+    text-align: center;
+    color: var(--text-color);
+    font-size: large;
+
+    padding-top: 10%;
+    display: flex;
+    flex-direction: column;
+    height: 70%;
+    margin: 0 auto;
+
+
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.home-introduction h3 {
+    padding-top: 0;
+    margin-top: 0;
+    font-weight: normal;
+    font-size: large;
+    font-style: italic;
+
+    font-family: var(--body-font);
+    font-weight: 300;
+
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 0;
+    padding-left: 1%;
+}
+
+.home-introduction ul {
+    margin-top: auto;
+}
+
+li {
+    list-style-type: none;
+    padding: 10px;
+
+}
+
+.image-button {
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    /* icon above text */
+    align-items: center;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    color: var(--text-color);
+}
+
+.image-button:hover {
+
+    transform: scale(1.1);
+}
+
+.button-image {
+    width: 80px;
+    height: 80px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}

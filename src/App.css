@@ -1,0 +1,189 @@
+:root {
+    --card-bg: #D9E1F1;
+    --card-border: #BAD6EB;
+    --text-color: #081F5C;
+    --button-bg: #ffffff;
+
+    --topbar-bg: #7096D1;
+    --topbar-text: #F7F2EB;
+    --exit-button-bg: #a0c2dd;
+    --exit-button-hover-bg: #334EAC;
+    --text-headings: #081F5C;
+    --exit-button-hover-text: #F7F2EB;
+
+    --heading-font: 'Libre Baskerville', serif;
+    --body-font: 'Montserrat', sans-serif;
+}
+
+.scene.day {
+    --card-bg: #D9E1F1;
+    --card-border: #BAD6EB;
+    --text-color: #081F5C;
+    --button-bg: #ffffff;
+
+    --topbar-bg: #7096D1;
+    --topbar-text: #F7F2EB;
+    --exit-button-bg: #a0c2dd;
+    --exit-button-hover-bg: #334EAC;
+    --exit-button-hover-text: #F7F2EB;
+    --text-headings: #081F5C;
+}
+
+.scene.night {
+    --card-bg: #1E2E4F;
+    --card-border: #192338;
+    --text-color: #8FB3E2;
+    --button-bg: #ffffff;
+
+    --topbar-bg: #8FB3E2;
+    --topbar-text: #31487A;
+
+    --text-headings: #8FB3E2;
+    --exit-button-hover-text: #F7F2EB;
+
+
+}
+
+body {
+    font-family: var(--body-font);
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+.card-header,
+.window-topbar {
+    font-family: var(--heading-font);
+}
+
+
+
+.toggleButton {
+    position: absolute;
+    top: 17.7%;
+    left: 14.25%;
+    z-index: 10;
+    background: transparent;
+    border: none;
+    transition: transform 0.2s ease;
+}
+
+.toggleButton .button-sun {
+    width: 45px;
+    height: 45px;
+}
+
+.toggleButton:hover {
+
+    transform: scale(1.1);
+}
+
+.musicButton {
+    position: absolute;
+    bottom: 1%;
+    left: 5%;
+    width: 120px;
+    background: transparent;
+    border: none;
+    z-index: 3;
+    transition: transform 0.2s ease;
+}
+
+.musicButton:hover {
+    transform: scale(1.03);
+}
+
+.scene {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+
+}
+
+.wall-floor {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 100vh;
+    pointer-events: none;
+}
+
+.roomBackground {
+    height: 100vh;
+    width: auto;
+    display: block;
+}
+
+.lights {
+    position: absolute;
+    top: 6%;
+    right: 6%;
+    width: 260px;
+    z-index: 3;
+    pointer-events: none;
+}
+
+
+.windowPicture {
+    position: absolute;
+    top: 8%;
+    left: 4.8%;
+    width: 450px;
+    z-index: 1;
+}
+
+.fire {
+    position: absolute;
+    bottom: 17%;
+    right: 2%;
+    width: 330px;
+    z-index: 3;
+}
+
+.frog {
+    position: absolute;
+    bottom: 0%;
+    left: 12%;
+    width: 200px;
+    z-index: 3;
+}
+
+.table {
+    position: absolute;
+    bottom: 14%;
+    left: 14%;
+    width: 270px;
+    z-index: 1;
+}
+
+.teaSet {
+    position: absolute;
+    bottom: 38%;
+    left: 21%;
+    width: 100px;
+    z-index: 1;
+}
+
+.fireplace {
+    position: absolute;
+    bottom: 1%;
+    right: -6%;
+    width: 620px;
+    z-index: 2;
+}
+
+.chair {
+    position: absolute;
+    bottom: -2%;
+    left: 2%;
+    width: 400px;
+    z-index: 2;
+}
