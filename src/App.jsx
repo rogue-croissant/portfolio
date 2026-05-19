@@ -4,7 +4,7 @@ import { ThemeContext } from './context/ThemeContext';
 import { Card } from "./component/Card";
 import backgroundDay from "./image/floor_wall4.png";
 import backgroundNight from "./image/floor_wall5.png";
-import chair from "./image/frog_chair.png";
+import chair from "./image/frog_chair-ezgif.com-compress-png.png";
 import fireplaceDay from "./image/fireplaceDay.png";
 import fireplaceNight from "./image/fireplaceNight.png";
 import fire from "./image/Red_Bloom.png";
