@@ -1,5 +1,5 @@
 //import React, { useState, useEffect } from "react";
-import './About.css';
+import './Work.css';
 import pumpkin from "../icons/profile.jpg";
 import { Window } from "../component/Window";
 export const About = ({ onClose }) => {

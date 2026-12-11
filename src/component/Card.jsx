@@ -18,7 +18,6 @@ export const Card = () => {
             return [...prev, cardName];
         });
     }
-
     return (
         <div className="page">
             <div className="home-card-container">

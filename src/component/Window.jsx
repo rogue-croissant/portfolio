@@ -9,7 +9,7 @@ export const Window = ({
     children,
     onClose,
     width = "35%",
-    height = "450px"
+    height = "500px"
 }) => {
 
     const windowRef = useRef(null);

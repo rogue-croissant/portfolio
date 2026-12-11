@@ -1,0 +1,105 @@
+.project-icon {
+    width: 300px;
+    height: 200px;
+    border-radius: 10%;
+    object-fit: contain;
+}
+
+.project-icon:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+#project-starlight {
+    border: 5px solid #E78B32;
+    border-width: 5px;
+}
+
+.project-names {
+    font-size: 1.2rem;
+    color: var(--text-color);
+    margin-bottom: 20px;
+}
+
+.work-heading {
+    font-size: 1.5rem;
+    color: var(--text-headings);
+    margin-bottom: 10px;
+}
+
+.work-introduction {
+    width: auto;
+    overflow: hidden;
+}
+
+.my-work-list {
+    align-items: left;
+    justify-content: left;
+}
+
+.my-work-list li {
+    background-color: var(--topbar-bg);
+    border-radius: 10px;
+    color: var(--topbar-text);
+}
+
+.work-development {
+    width: 300px;
+    float: left;
+}
+
+.work-tools {
+    width: auto;
+    float: right;
+    padding-right: 30px;
+}
+
+
+.work-introduction li:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.application-container {
+    overflow-y: auto;
+    padding-left: 30px;
+    padding-top: 10px;
+    flex: 1;
+    scrollbar-gutter: stable;
+}
+
+.application-container p {
+    color: var(--text-color);
+}
+
+.divider {
+    height: 1px;
+    background-color: #ccc;
+    margin: 0 20px;
+    flex-shrink: 0;
+}
+
+.project-container {
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    border: none;
+}
+
+.project-images {
+    width: 20%;
+    height: 30%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+
+.application-container::-webkit-scrollbar {
+    width: 6px;
+}
+
+.application-container::-webkit-scrollbar-thumb {
+    background: var(--topbar-bg);
+    border-radius: 4px;
+}

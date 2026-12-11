@@ -6,6 +6,10 @@
     height: 100%;
 }
 
+a {
+    text-decoration: none;
+}
+
 .links-list {
     list-style: none;
     padding: 0;
