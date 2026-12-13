@@ -1,6 +1,6 @@
 import musicAppIcon from "../icons/starlightPlayer_icon_day.png";
-import droneAppIcon from "../icons/starlightPlayer_icon_day.png";
-import rideYourRentIcon from "../icons/starlightPlayer_icon_day.png";
+import droneAppIcon from "../icons/arduinoDrone_icon_day.png";
+import rideYourRentIcon from "../icons/rideYouRentApp_icon_day.png";
 import './About.css';
 import { Window } from "../component/Window";
 
@@ -60,11 +60,10 @@ export const Work = ({ onClose }) => {
                 <div className="divider" />
 
                 <div className="project-container">
-                    <img src={droneAppIcon} alt="arduino-drone" className="project-icon " />
+                    <img id="project-arduinoDrone" src={droneAppIcon} alt="arduino-drone" className="project-icon " />
                     <div className="project-description">
                         <h1 className="work-heading">Arduino Uno R3 drone application</h1>
-                        <p>This is a music application that is meant to be visually appealing and connects to your spotify account,
-                            you can select music from your favorite playlists and enjoy the custom player in the background</p>
+                        <p>A drone application developed in my 3rd year of varsity, i redid most of the code and improved the user interface a bit.</p>
                         <p>it is made using wpf and c# with visual studio</p>
                         <p>all programming and art work is done by me, feel free to check out my code on <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">GitHub</a>!</p>
                         <p> see a small demo <a href="https://starlight-player.vercel.app/" target="_blank" rel="noopener noreferrer">here</a>!</p>
@@ -74,12 +73,11 @@ export const Work = ({ onClose }) => {
                 <div className="divider" />
 
                 <div className="project-container">
-                    <img src={rideYourRentIcon} alt="ride-your-rent" className="project-icon " />
+                    <img id="project-rideYouRent" src={rideYourRentIcon} alt="ride-your-rent" className="project-icon " />
                     <div className="project-description">
                         <h1 className="work-heading">Ride you rent application</h1>
-                        <p>This is a music application that is meant to be visually appealing and connects to your spotify account,
-                            you can select music from your favorite playlists and enjoy the custom player in the background</p>
-                        <p>it is made using wpf and c# with visual studio</p>
+                        <p>a simple Crud application build for managing vehicle rentals,...</p>
+                        <p>it is made using ASP.net and c# with visual studio with SSMS for the database management</p>
                         <p>all programming and art work is done by me, feel free to check out my code on <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">GitHub</a>!</p>
                         <p> see a small demo <a href="https://starlight-player.vercel.app/" target="_blank" rel="noopener noreferrer">here</a>!</p>
                     </div>

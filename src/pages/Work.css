@@ -12,6 +12,19 @@
 
 #project-starlight {
     border: 5px solid #E78B32;
+    background-color: var(--bgStarlightcon);
+    border-width: 5px;
+}
+
+#project-rideYouRent {
+    border: 5px solid #94313D;
+    background-color: var(--bgRideYouRentIcon);
+    border-width: 5px;
+}
+
+#project-arduinoDrone {
+    border: 5px solid #13A0A2;
+    background-color: var(--bgDroneIcon);
     border-width: 5px;
 }
 

@@ -13,6 +13,10 @@
 
     --heading-font: 'Libre Baskerville', serif;
     --body-font: 'Montserrat', sans-serif;
+
+    --bgDroneIcon: #13A0A2;
+    --bgStarlightcon: #E78B32;
+    --bgRideYouRentIcon: #94313D;
 }
 
 .scene.day {
@@ -27,6 +31,10 @@
     --exit-button-hover-bg: #334EAC;
     --exit-button-hover-text: #F7F2EB;
     --text-headings: #081F5C;
+
+    --bgDroneIcon: #13A0A2;
+    --bgStarlightcon: #E78B32;
+    --bgRideYouRentIcon: #94313D;
 }
 
 .scene.night {
@@ -40,6 +48,9 @@
 
     --text-headings: #8FB3E2;
     --exit-button-hover-text: #F7F2EB;
+    --bgDroneIcon: transparent;
+    --bgStarlightcon: transparent;
+    --bgRideYouRentIcon: transparent;
 }
 
 body {
