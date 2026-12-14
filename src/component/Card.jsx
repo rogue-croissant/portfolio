@@ -1,9 +1,9 @@
 import React, { useState } from "react";
 import './Card.css';
 import mushroom from "../icons/FROGGY.png";
-import dino from "../icons/DINO2.png";
-import pumpkin from "../icons/PUMPKIN2.png";
-import milk from "../icons/MILK.png";
+import dino from "../icons/DINO3.png";
+import pumpkin from "../icons/DINO.png";
+import milk from "../icons/MILK2.png";
 import { About } from "../pages/About";
 import { Work } from "../pages/Work";
 import { Links } from "../pages/Links";

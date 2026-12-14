@@ -1,7 +1,7 @@
 import React from "react";
 import '../component/Card.css';
 import { Window } from "../component/Window";
-import vroom from "../icons/vroomPadda.png";
+import vroom from "../icons/vroomPadda2.png";
 import './Contact.css';
 export const Contact = ({ onClose }) => {
     return (
