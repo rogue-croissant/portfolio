@@ -10,14 +10,20 @@
 
 .profile-text h1 {
     margin: 0;
-    color: var(--text-headings);
+
+    color: var(--name);
+
     font-size: 2rem;
 }
 
 .subtitle {
     margin: 5px 0 0;
-    color: var(--text-color);
+    color: var(--theBlueBerry);
     font-size: 1.1rem;
+}
+
+a {
+    color: var(--bg-link);
 }
 
 .divider {

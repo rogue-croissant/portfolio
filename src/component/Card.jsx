@@ -23,12 +23,15 @@ export const Card = () => {
             <div className="home-card-container">
                 <div className="topBar">
                     <div className="card-header">
-                        Home
+                        <label>Home</label>
                     </div>
                 </div>
                 <div className="home-introduction">
-                    <h1>Hallo! I'm Joscelind.</h1>
-                    <h3>fullstack software developer</h3>
+                    <div>
+                        <h2>Hallo!</h2><h2 className="myWelcome">I'm Joscelind.</h2>
+                        <h3 className="dumb">fullstack software developer</h3>
+                    </div>
+
                     <ul>
                         <li><button className="image-button" type="button" >
                             <img src={mushroom} alt="about" className="button-image" onClick={() => OpenCard("about")} />
@@ -56,29 +59,37 @@ export const Card = () => {
             </div>
 
 
-            {openCards.includes("about") && (
-                <About onClose={() =>
-                    setOpenCards(prev => prev.filter(card => card !== "about"))
-                } />
-            )}
+            {
+                openCards.includes("about") && (
+                    <About onClose={() =>
+                        setOpenCards(prev => prev.filter(card => card !== "about"))
+                    } />
+                )
+            }
 
-            {openCards.includes("work") && (
-                <Work onClose={() =>
-                    setOpenCards(prev => prev.filter(card => card !== "work"))
-                } />
-            )}
+            {
+                openCards.includes("work") && (
+                    <Work onClose={() =>
+                        setOpenCards(prev => prev.filter(card => card !== "work"))
+                    } />
+                )
+            }
 
-            {openCards.includes("links") && (
-                <Links onClose={() =>
-                    setOpenCards(prev => prev.filter(card => card !== "links"))
-                } />
-            )}
+            {
+                openCards.includes("links") && (
+                    <Links onClose={() =>
+                        setOpenCards(prev => prev.filter(card => card !== "links"))
+                    } />
+                )
+            }
 
-            {openCards.includes("contact") && (
-                <Contact onClose={() =>
-                    setOpenCards(prev => prev.filter(card => card !== "contact"))
-                } />
-            )}
+            {
+                openCards.includes("contact") && (
+                    <Contact onClose={() =>
+                        setOpenCards(prev => prev.filter(card => card !== "contact"))
+                    } />
+                )
+            }
 
         </div >
     );

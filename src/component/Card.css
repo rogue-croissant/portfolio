@@ -1,4 +1,5 @@
 .page {
+    font-family: var(--body-font);
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -8,9 +9,23 @@
     position: relative;
 }
 
+h2 {
+    display: inline-block;
+}
+
+.myWelcome {
+    color: var(--newColor);
+    padding-left: 15px;
+    font-family: introductionFont;
+}
+
+.dumb {
+    color: var(--theBlueBerry);
+}
+
 .home-card-container {
     background-color: var(--card-bg);
-    border: 2px solid var(--card-border);
+    border: none;
     border-radius: 1rem;
     box-shadow: 0px 3px 5px var(--card-border);
     border-color: var(--card-border);
@@ -55,6 +70,11 @@
     transition: transform 0.2s ease;
 }
 
+.button-text {
+    font-family: var(--linkFonts);
+    font-size: larger;
+}
+
 .exitButton:hover {
     color: var(--exit-button-hover-text);
     background-color: var(--exit-button-hover-bg);
@@ -96,6 +116,7 @@ ul {
     gap: 15px;
     padding: 0;
     padding-left: 1%;
+
 }
 
 .home-introduction ul {

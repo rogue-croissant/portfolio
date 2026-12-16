@@ -1,3 +1,39 @@
+@font-face {
+    font-family: myFont;
+    /* set name */
+    src: url('Fonts/Montserrat-Regular.otf');
+    /* url of the font */
+}
+
+@font-face {
+    font-family: myHeadingFont;
+    /* set name */
+    src: url('Fonts/Poppins-Regular.otf');
+    /* url of the font
+    komika for links
+    */
+}
+
+@font-face {
+    font-family: introductionFont;
+    /* set name */
+    src: url('Fonts/SinkinSans-400Regular.otf');
+    /* url of the font 
+        amatic bold
+
+    */
+}
+
+@font-face {
+    font-family: linkFonts;
+    /* set name */
+    src: url('Fonts/PlayfairDisplaySC-Bold.otf');
+    /* url of the font 
+        amatic bold
+
+    */
+}
+
 :root {
     --card-bg: #D9E1F1;
     --card-border: #BAD6EB;
@@ -11,12 +47,20 @@
     --text-headings: #081F5C;
     --exit-button-hover-text: #F7F2EB;
 
-    --heading-font: 'Libre Baskerville', serif;
-    --body-font: 'Montserrat', sans-serif;
+    --heading-font: 'myHeadingFont', serif;
+    --body-font: 'myFont', sans-serif;
 
     --bgDroneIcon: #13A0A2;
     --bgStarlightcon: #E78B32;
     --bgRideYouRentIcon: #94313D;
+
+    --bg-link: #E78B32;
+
+    --name: #7096D1;
+
+
+    --newColor: #918EF4;
+    --theBlueBerry: #081F5C;
 }
 
 .scene.day {
@@ -35,22 +79,36 @@
     --bgDroneIcon: #13A0A2;
     --bgStarlightcon: #E78B32;
     --bgRideYouRentIcon: #94313D;
+
+    --bg-link: #E78B32;
+
+    --name: #081F5C;
+
+    --newColor: #FA9058;
+    --theBlueBerry: #306BAC;
 }
 
 .scene.night {
-    --card-bg: #1E2E4F;
-    --card-border: #192338;
-    --text-color: #8FB3E2;
+    --card-bg: #274C77;
+    --card-border: #274C77;
+    --text-color: #E7ECEF;
     --button-bg: #ffffff;
 
     --topbar-bg: #8FB3E2;
-    --topbar-text: #31487A;
+    --topbar-text: #274C77;
 
     --text-headings: #8FB3E2;
     --exit-button-hover-text: #F7F2EB;
     --bgDroneIcon: transparent;
     --bgStarlightcon: transparent;
     --bgRideYouRentIcon: transparent;
+
+    --bg-link: #918EF4;
+
+    --name: #7096D1;
+
+    --newColor: #918EF4;
+    --theBlueBerry: #9BC43C;
 }
 
 body {
