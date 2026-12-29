@@ -80,12 +80,12 @@
     --bgStarlightcon: #E78B32;
     --bgRideYouRentIcon: #94313D;
 
-    --bg-link: #E78B32;
+    --bg-link: #7096D1;
 
-    --name: #081F5C;
+    --name: #7096D1;
 
-    --newColor: #FA9058;
-    --theBlueBerry: #306BAC;
+    --newColor: #7096D1;
+    --theBlueBerry: #081F5C;
 }
 
 .scene.night {
@@ -105,10 +105,11 @@
 
     --bg-link: #918EF4;
 
+
     --name: #7096D1;
 
     --newColor: #918EF4;
-    --theBlueBerry: #9BC43C;
+    --theBlueBerry: #E7ECEF;
 }
 
 body {

@@ -26,7 +26,7 @@ export const About = ({ onClose }) => {
                     <li>C#</li>
                     <li>SQL</li>
                 </ul>
-                <p>Interested in working with me? send me an email at <a href="mailto:`joscelindoosthuizen703`@gmail.com">joscelindoosthuizen703@gmail.com</a></p>
+                <p>Interested in working with me? send me an email at <a href="mailto:`joscelindoosthuizen`@gmail.com">joscelindoosthuizen@gmail.com</a></p>
 
                 <h3>Education</h3>
                 <p>Completed at Emeris: </p>

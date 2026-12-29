@@ -53,7 +53,7 @@
 .my-work-list li {
     background-color: var(--topbar-bg);
     border-radius: 10px;
-    color: var(--topbar-text);
+    color: var(--card-bg);
 }
 
 .work-development {

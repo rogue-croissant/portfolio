@@ -10,7 +10,7 @@ export const Contact = ({ onClose }) => {
                 <h1>yippy!</h1>
                 <p> contact me through mail! </p>
                 <img src={vroom} alt="contact-picture" className="contact-email-picture" />
-                <p>email me at: <a href="mailto:joscelindoosthuizen703@gmail.com">joscelindoosthuizen703@gmail.com</a></p>
+                <p>email me at: <a href="mailto:joscelindoosthuizen@gmail.com">joscelindoosthuizen@gmail.com</a></p>
                 <p>or press the button below to open your mail app.</p>
                 <button className="contact-button" type="button" >Send me an email</button>
             </div>

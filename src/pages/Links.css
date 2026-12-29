@@ -10,6 +10,10 @@ a {
     text-decoration: none;
 }
 
+p {
+    color: var(--text-color);
+}
+
 .links-list {
     list-style: none;
     padding: 0;
